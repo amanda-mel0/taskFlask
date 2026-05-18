@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Sistema Flask - Contato</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Flask<span>App</span></div>
+            <ul>
+                <li><a href="/" class="active">Home</a></li>
+                <li><a href="/sobre">Sobre</a></li>
+                <li><a href="/servicos">Serviços</a></li>
+                <li><a href="/contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    {% block base %}
+
+    <main class="container">
+        <section class="hero">
+            <h1>Duvidas sobre o projeto?</h1>
+            <p>Dúvidas sobre o projeto ou suporte técnico? Utilize os canais abaixo:</p>
+        </section>
+
+        <section class="features">
+            <div class="card">
+                <i class="fa-regular fa-envelope"></i>
+                <h3>Email</h3>               
+                <p>suporte.aluno@escola.com</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-phone"></i>
+                <h3>Telefone</h3>
+                <p>(75)99181-4775</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-location-dot"></i>
+                <h3>Laboratório</h3>
+                <p>Bloco C - Sala 204</p>
+            </div>
+        </section>
+    </main>
+    {% endblock %}
+    <footer>
+        <p>&copy; 2026 Projeto Técnico - Desenvolvimento de Sistemas</p>
+    </footer>
+</body>
+</html>

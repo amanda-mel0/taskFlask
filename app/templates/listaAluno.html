@@ -1,0 +1,29 @@
+{% extends 'base.html' %} {% block base %}
+
+<h2>Lista de Alunos</h2>
+
+<table border="1">
+  <tr>
+    <th>Matrícula</th>
+    <th>Nome</th>
+    <th>Email</th>
+  </tr>
+
+  {% if alunos %} {% for aluno in alunos %}
+
+  <tr>
+    <td>{{ aluno.matricula }}</td>
+    <td>{{ aluno.nome }}</td>
+    <td>{{ aluno.email }}</td>
+  </tr>
+
+  {% endfor %} {% else %}
+
+  <tr>
+    <td colspan="3">Nenhum aluno cadastrado</td>
+  </tr>
+
+  {% endif %}
+</table>
+
+{% endblock %}
